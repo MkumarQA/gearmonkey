@@ -1,0 +1,15 @@
+# secrets
+.env
+*.json
+# logs, backups and run output can hold customer data
+run.log
+*.log
+*.bak*
+target/
+reports/
+
+.slack-listener/
+
+# holds real values, do not commit
+.env.example
+
